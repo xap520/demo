@@ -1,0 +1,20 @@
+// 小屏幕
+@mixin media-sm() {
+  @media screen and (width <= 768px) {
+    @content;
+  }
+}
+
+// 中等屏幕
+@mixin media-md() {
+  @media screen and (width >= 768px) and (width <= 1200px) {
+    @content;
+  }
+}
+
+// 超大屏幕
+@mixin media-lg() {
+  @media screen and (width >= 1200px) {
+    @content;
+  }
+}

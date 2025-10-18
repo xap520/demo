@@ -1,0 +1,218 @@
+.wrapper {
+  position: relative;
+  min-height: 100vh;
+  background: #fff;
+}
+
+.headerRightIcon {
+  width: 20px;
+  height: 20px;
+  border-radius: 10px;
+  transition: background-color 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.addIcon {
+  width: 20px;
+  height: 20px;
+}
+
+.searchWrap {
+  padding: 0 12px 12px 12px;
+  background-color: #F6F7F8E5;
+}
+
+.content {
+  position: relative;
+  height: calc(100vh - 120px);
+  overflow: auto;
+  padding: 12px;
+  padding-top: 0;
+  border-top: 0.5px solid #EBEFF5;
+}
+
+.pinnedSection {
+  background: #fff;
+  border-radius: 12px;
+  margin-bottom: 12px;
+  position: relative;
+}
+
+/* 区域底部分割线：左右各 12px 缩进 */
+.pinnedSection::after {
+  content: '';
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  bottom: 0;
+  height: 1px;
+  background: #EBEFF5;
+}
+
+.pinnedItem {
+  display: flex;
+  align-items: center;
+  height: 48px;
+  padding: 12px 4px;
+  transition: background-color 0.2s;
+  position: relative;
+}
+
+// .pinnedItem:hover {
+//   background-color: #f8f8f8;
+// }
+
+// .pinnedItem:active {
+//   background-color: #f0f0f0;
+// }
+
+/* 菜单内部的分割线：从图标右侧开始到右侧内边距 12px */
+.pinnedItem:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  left: calc(4px + 36px + 12px); /* 左内边距4 + 图标36 + 间距12 */
+  right: 12px;
+  bottom: 0;
+  height: 1px;
+  background: #F0F0F0;
+}
+
+.pinnedIcon {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  background: #f2f3f5;
+  margin-right: 12px;
+}
+
+.pinnedIconImg {
+  width: 36px;
+  height: 36px;
+  margin-right: 12px;
+  display: block;
+  border-radius: 4px;
+}
+
+.pinnedTitle {
+  font-size: 14px;
+  line-height: 14px;
+  font-weight: 400;
+  color: #000;
+}
+
+.officialBadge {
+  margin-left: 6px;
+  width: 60px;
+  height: 16px;
+  display: inline-block;
+}
+
+.section {
+  margin-top: 8px;
+  position: relative;
+}
+
+/* 字母分组区域底部分割线：左右各 12px 缩进 */
+.section::after {
+  content: '';
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  bottom: 0;
+  height: 1px;
+  background: #EBEFF5;
+}
+
+.sectionHeader {
+  font-size: 12px;
+  color: #999;
+  padding: 6px 0;
+}
+
+.list {
+  background: #fff;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  padding: 12px 0;
+  position: relative;
+  // cursor: pointer;
+  // transition: background-color 0.2s ease;
+  
+  // &:hover {
+  //   background-color: #f5f5f5;
+  // }
+  
+  // &:active {
+  //   background-color: #e0e0e0;
+  // }
+}
+
+/* 联系人项分割线：从头像右侧开始到右侧 12px */
+.item:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  left: calc(44px + 12px); /* 头像44 + 间距12 */
+  right: 12px;
+  bottom: 0;
+  height: 1px;
+  background: #F0F0F0;
+}
+
+.itemAvatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 22px;
+  background: #f2f3f5;
+  margin-right: 12px;
+}
+
+.csAvatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 4px;
+  overflow: hidden;
+  margin-right: 12px;
+}
+
+.itemAvatarImg {
+  width: 36px;
+  height: 36px;
+  border-radius: 4px;
+  object-fit: cover;
+  margin-right: 12px;
+  display: block;
+}
+
+.itemMain {}
+.itemName { font-size: 15px; color: #111; }
+
+.indexBar {
+  position: fixed;
+  right: 6px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  user-select: none;
+}
+
+.indexItem {
+  padding: 0;
+  font-size: 8px;
+  color: #000000;
+  line-height: 11px;
+}
+
+.active {
+  color: #0080FF;
+  font-size: 12px;
+}
+
+

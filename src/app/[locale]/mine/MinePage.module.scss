@@ -1,0 +1,240 @@
+.minePage {
+  height: calc(100vh - 42px - env(safe-area-inset-bottom) - 10px); // 减去底部导航栏高度42px + 安全距离
+  background-color: #fff;
+  overflow-y: auto; // 允许垂直滚动
+  -webkit-overflow-scrolling: touch; // iOS平滑滚动
+}
+
+// 用户信息区域
+.userSection {
+  background-color: #fff;
+  padding: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+//   margin-bottom: 12px;
+  position: relative;
+}
+
+.userInfo {
+  display: flex;
+  align-items: center;
+  flex: 1;
+}
+
+.avatar {
+  width: 56px;
+  height: 56px;
+  margin-right: 16px;
+  position: relative;
+}
+
+.avatarImg {
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  object-fit: cover;
+  display: block;
+}
+
+.avatarPlaceholder {
+  width: 100%;
+  height: 100%;
+  background-color: #e0e0e0;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  color: #999;
+  border: 1px solid #ddd;
+}
+
+.userDetails {
+  flex: 1;
+}
+
+.nickname {
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+  color: #000;
+  margin-bottom: 4px;
+}
+
+.userId {
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 400;
+  color: #667180;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.copyBtn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 2px;
+  border-radius: 2px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  
+  // &:hover {
+  //   background-color: #f0f0f0;
+  // }
+}
+
+.copyIconImg {
+  width: 12px;
+  height: 12px;
+}
+
+.userAvatar {
+  width: 40px;
+  height: 40px;
+  margin-right: 8px;
+}
+
+.arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+// 菜单区域
+.menuSection {
+  background-color: #fff;
+  margin-bottom: 12px;
+}
+
+.sectionTitle {
+  font-size: 12px;
+  color: #7C8894;
+  padding: 12px;
+  padding-bottom: 8px;
+  font-weight: 400;
+}
+
+.menuItem {
+  height: 48px;
+  display: flex;
+  align-items: center;
+  padding: 12px;
+//   border-bottom: 1px solid #f0f0f0;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  
+  &:last-child {
+    position: relative;
+    
+    &::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 12px;
+      right: 12px;
+      height: 0.5px;
+      background-color: #EBEFF5;
+    }
+  }
+  
+//   &:hover {
+//     background-color: #f8f8f8;
+//   }
+  
+  &:active {
+    background-color: #F6F7F8E5;
+  }
+}
+
+.menuIcon {
+  width: 25px;
+  height: 25px;
+  margin-right: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  margin-right: 12px;
+  flex-shrink: 0;
+}
+
+.menuIconImg {
+  width: 25px;
+  height: 25px;
+}
+
+.menuContent {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.menuTitle {
+  font-size: 14px;
+  color: #000;
+  font-weight: 400;
+  line-height: 20px;
+}
+
+.menuSubtitle {
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 20px;
+  color: #98A4B2;
+  margin-left: auto;
+}
+
+.menuArrow {
+  width: 14px;
+  height: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.arrowIconImg {
+  width: 14px;
+  height: 14px;
+}
+
+// 响应式设计
+@media (max-width: 375px) {
+  .userSection {
+    padding: 12px;
+  }
+  
+  .avatar {
+    width: 56px;
+    height: 56px;
+    margin-right: 16px;
+  }
+  
+  .userAvatar {
+    width: 36px;
+    height: 36px;
+  }
+  
+  .menuItem {
+    padding: 12px;
+  }
+  
+  .menuIcon {
+    width: 22px;
+    height: 22px;
+    margin-right: 10px;
+  }
+  
+  .menuTitle {
+    font-size: 14px;
+  }
+  
+  .menuSubtitle {
+    font-size: 12px;
+  }
+}

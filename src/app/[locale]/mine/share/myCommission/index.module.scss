@@ -1,0 +1,37 @@
+.commission_container {
+  :global {
+    .adm-pull-to-refresh {
+      height: 100%;
+      margin-bottom: 60px;
+    }
+
+    .adm-pull-to-refresh {
+      overflow: auto;
+      scrollbar-width: none;
+      /* Firefox */
+      -ms-overflow-style: none;
+      /* IE/Edge */
+    }
+
+    /* Chrome/Safari/Opera */
+    .adm-pull-to-refresh::-webkit-scrollbar {
+      display: none;
+    }
+  }
+  .commission__header::-webkit-scrollbar {
+    display: none;
+  }
+  .menu_swap {
+    box-shadow: 0px 0px 6px 0px #00000040;
+  }
+
+  .empty_box {
+    margin-top: 102px;
+    height: 162px;
+    width: 162px;
+  }
+
+  .arrow_style {
+    height: 10px;
+  }
+}

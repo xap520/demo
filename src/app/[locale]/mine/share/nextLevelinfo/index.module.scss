@@ -1,0 +1,86 @@
+.level_info__container {
+  .empty_box {
+    margin-top: 102px;
+    img {
+      height: 162px;
+      width: 162px;
+    }
+  }
+  .copn_img_box {
+    img {
+      height: 12px;
+    }
+  }
+  .search_box {
+    padding: 0px 12px;
+    img {
+      height: 10px;
+    }
+    :global {
+      .adm-input {
+        input {
+          font-size: 12px;
+        }
+      }
+    }
+  }
+  :global {
+    .adm-input {
+      flex: 1;
+    }
+
+    .adm-pull-to-refresh {
+      height: 100%;
+      margin-bottom: 100px;
+    }
+
+    .adm-pull-to-refresh {
+      overflow: auto;
+      scrollbar-width: none;
+      /* Firefox */
+      -ms-overflow-style: none;
+      /* IE/Edge */
+    }
+
+    /* Chrome/Safari/Opera */
+    .adm-pull-to-refresh::-webkit-scrollbar {
+      display: none;
+    }
+  }
+}
+
+.pop_top {
+  height: 16px;
+}
+
+.copy_style {
+  height: 12px;
+}
+
+.arrow_style {
+  height: 8px;
+  .menu_swap {
+    box-shadow: 0px 0px 6px 0px #00000040;
+  }
+
+  .bottom_style {
+    border-radius: 14px 14px 0px 0px;
+  }
+
+  .info_style {
+    border-radius: 14px 14px 0px 0px;
+  }
+
+  .scroll-container {
+    overflow: auto;
+    scrollbar-width: none;
+    /* Firefox */
+    -ms-overflow-style: none;
+    /* IE/Edge */
+  }
+
+  /* Chrome/Safari/Opera */
+  .scroll-container::-webkit-scrollbar {
+    display: none;
+  }
+}

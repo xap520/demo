@@ -1,0 +1,84 @@
+// 默认主题
+@mixin theme-light() {
+  :global([data-theme='light']) & {
+    @content;
+  }
+}
+// 黑夜主题
+@mixin theme-night() {
+  :global([data-theme='dark']) & {
+    @content;
+  }
+}
+/* 
+横屏
+*/
+@mixin theme-horizonEvent() {
+  :global([data-horizonEvent='horizonEvent']) & {
+    @content;
+  }
+}
+
+@mixin imgVerify(
+  $module: '',
+  $name: '',
+  $value: '',
+  $isImage: false,
+  $status: false,
+  $isCommon: false,
+  $ext: png
+) {
+  $themes: light, dark; // 主题列表
+
+  @if $isCommon {
+    @each $theme in $themes {
+      @if $theme==light {
+        [data-theme='#{$theme}'] & {
+          @if $status {
+            background: url('~@/images/common/#{$name}_#{$status}.#{$ext}');
+
+            @content;
+          } @else {
+            background: url('~@/images/common/#{$name}.#{$ext}');
+
+            @content;
+          }
+        }
+      } @else {
+        [data-theme='#{$theme}'] & {
+          @if $status {
+            background: url('~@/images/common/#{$name}_#{$theme}_#{$status}.#{$ext}');
+            @content;
+          } @else {
+            background: url('~@/images/common/#{$name}_#{$theme}.#{$ext}');
+            @content;
+          }
+        }
+      }
+    }
+  } @else {
+    @each $theme in $themes {
+      @if $theme== 'light' {
+        [data-theme='#{$theme}'] & {
+          @if $status {
+            background: url('~@/images/#{$platform}/#{$module}/#{$name}_#{$status}.#{$ext}');
+            @content;
+          } @else {
+            background: url('~@/images/#{$platform}/#{$module}/#{$name}.#{$ext}');
+            @content;
+          }
+        }
+      } @else {
+        [data-theme='#{$theme}'] & {
+          @if $status {
+            background: url('~@/images/#{$platform}/#{$module}/#{$name}_#{$theme}_#{$status}.#{$ext}');
+            @content;
+          } @else {
+            background: url('~@/images/#{$platform}/#{$module}/#{$name}_#{$theme}.#{$ext}');
+            @content;
+          }
+        }
+      }
+    }
+  }
+}

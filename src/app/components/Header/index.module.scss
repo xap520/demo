@@ -1,0 +1,41 @@
+.header {
+  position: relative;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #F6F7F8E5;
+}
+
+.sideLeft,
+.sideRight {
+  display: flex;
+  align-items: center;
+  box-sizing: content-box;
+}
+
+.sideLeft {
+  padding-left: 12px;
+}
+
+.sideRight {
+  padding-right: 12px;
+}
+
+.title {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  font-size: 18px;
+  font-weight: 600;
+  pointer-events: none;
+}
+
+.backBtn { 
+  cursor: pointer; 
+  width: 20px;
+  height: 20px;
+}
+

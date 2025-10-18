@@ -1,0 +1,15 @@
+.loading {
+  position: fixed;
+  top: 25%;
+  left: 50%;
+  z-index: 999;
+  margin-top: 50px;
+  margin-left: -35px;
+  overflow: hidden;
+  border-radius: 10px;
+  opacity: 0.8;
+
+  img {
+    width: 70px !important;
+  }
+}

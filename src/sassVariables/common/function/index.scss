@@ -1,0 +1,5 @@
+@function y-rate-2-px($size) {
+  /* 部分真机不能解析1px */
+  /* prettier-ignore */
+  @return round($size * 50) * 1PX;
+}

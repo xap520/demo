@@ -1,0 +1,58 @@
+.statics_container {
+  .arrow_style {
+    height: 10px;
+  }
+  .scroll_container {
+    overflow: auto;
+    overflow-x: scroll;
+    scrollbar-width: none;
+    /* Firefox */
+    -ms-overflow-style: none;
+    /* IE/Edge */
+  }
+
+  /* Chrome/Safari/Opera */
+  .scroll_container::-webkit-scrollbar {
+    display: none;
+  }
+  :global {
+    .adm-tabs-tab-list {
+      width: 100vw !important;
+      margin: 0px 0px;
+      background: #fff !important;
+      border-radius: 0px;
+      margin-bottom: 0px;
+      height: 36px;
+    }
+
+    .adm-tabs-tab-line {
+      background: #05a9fc !important;
+      height: 2px;
+      border-radius: 100px;
+    }
+
+    .adm-tabs-tab-active {
+      color: #000 !important;
+      background: #fff;
+      padding: 0px !important;
+      font-size: 12px;
+      width: 36px;
+      text-align: center;
+    }
+    .adm-tabs-tab {
+      font-size: 12px;
+      text-align: center;
+      width: 36px;
+      color: #7c8894;
+    }
+
+    .adm-nav-bar {
+      background: #fff;
+    }
+
+    .adm-tabs-header {
+      background: #fff;
+      height: 36px;
+    }
+  }
+}

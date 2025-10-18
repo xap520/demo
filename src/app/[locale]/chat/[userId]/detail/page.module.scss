@@ -1,0 +1,98 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background-color: #fff;
+}
+
+.headerBorder {
+  height: 0.5px;
+  background-color: #EBEFF5;
+}
+
+// 详情页白色Header
+.whiteHeader {
+  background-color: #fff !important;
+}
+
+// 详情页容器
+.detailContainer {
+  padding: 0;
+}
+
+// 三大块区域
+.section {
+  position: relative;
+  
+  &:first-child {
+    padding: 12px 0;
+    height: 88px;
+  }
+  
+  &:not(:first-child) {
+    margin-top: 12px;
+  }
+  
+  &:not(:last-child)::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 12px;
+    right: 12px;
+    height: 0.5px;
+    background-color: #EBEFF5;
+  }
+}
+
+// 详情页条目基础样式
+.detailItem {
+  display: flex;
+  align-items: center;
+  padding: 12px;
+}
+
+.detailItemText {
+  font-size: 14px;
+  color: #000;
+  font-weight: 400;
+  line-height: 24px;
+  flex: 1;
+}
+
+// 带箭头的条目
+.detailItemWithArrow {
+  display: flex;
+  align-items: center;
+  padding: 12px;
+  height: 48px;
+}
+
+// 带开关的条目
+.detailItemWithSwitch {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 12px;
+}
+
+// 头像样式
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 4px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+// 右箭头样式
+.rightArrow {
+  width: 16px;
+  height: 16px;
+  margin-left: 4px;
+}
+
+// 开关样式
+.switch {
+  width: 38px;
+  height: 20px;
+}

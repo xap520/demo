@@ -1,0 +1,207 @@
+.container {
+  min-height: 100vh;
+  background-color: #fff;
+}
+
+.content {
+  flex: 1;
+  overflow-y: auto;
+}
+
+.loading,
+.empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 200px;
+}
+
+.loadingText,
+.emptyText {
+  font-size: 14px;
+  color: #999;
+}
+
+.list {
+  padding: 16px;
+}
+
+.requestItem {
+  display: flex;
+  align-items: flex-start;
+  padding: 16px 0;
+  border-bottom: 1px solid #F0F0F0;
+}
+
+.requestItem:last-child {
+  border-bottom: none;
+}
+
+.avatarContainer {
+  margin-right: 12px;
+  flex-shrink: 0;
+}
+
+.avatar {
+  width: 50px;
+  height: 50px;
+  border-radius: 25px;
+  object-fit: cover;
+  background-color: #F5F5F5;
+}
+
+.contentSection {
+  flex: 1;
+  min-width: 0;
+  margin-right: 12px;
+}
+
+.nameRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 4px;
+}
+
+.name {
+  font-size: 16px;
+  font-weight: 500;
+  color: #000;
+}
+
+.time {
+  font-size: 12px;
+  color: #999;
+}
+
+.imId {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 8px;
+}
+
+.applicationText {
+  font-size: 14px;
+  color: #333;
+  line-height: 20px;
+  margin-bottom: 8px;
+  word-break: break-word;
+}
+
+.remark {
+  font-size: 12px;
+  color: #999;
+  background-color: #F5F5F5;
+  padding: 4px 8px;
+  border-radius: 4px;
+  display: inline-block;
+}
+
+.actionSection {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.acceptButton,
+.rejectButton {
+  width: 60px;
+  height: 32px;
+  border: none;
+  border-radius: 16px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.acceptButton {
+  background-color: #007AFF;
+  color: #fff;
+}
+
+.acceptButton:hover {
+  background-color: #0056CC;
+}
+
+.acceptButton:active {
+  background-color: #004499;
+}
+
+.rejectButton {
+  background-color: #F5F5F5;
+  color: #666;
+  border: 1px solid #E0E0E0;
+}
+
+.rejectButton:hover {
+  background-color: #EEEEEE;
+}
+
+.rejectButton:active {
+  background-color: #E0E0E0;
+}
+
+// 新增样式
+.sectionHeader {
+  font-size: 14px;
+  color: #999;
+  padding: 16px 0 8px 0;
+  background-color: #F8F8F8;
+  margin: 0 -16px;
+  padding-left: 16px;
+  font-weight: 500;
+}
+
+.statusText {
+  font-size: 14px;
+  color: #999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 60px;
+}
+
+.viewButton {
+  width: 60px;
+  height: 32px;
+  border: 1px solid #E0E0E0;
+  border-radius: 16px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #666;
+  background-color: #F5F5F5;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.viewButton:hover {
+  background-color: #EEEEEE;
+}
+
+.viewButton:active {
+  background-color: #E0E0E0;
+}
+
+.deleteButton {
+  width: 60px;
+  height: 32px;
+  border: none;
+  border-radius: 16px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #fff;
+  background-color: #FF3B30;
+  cursor: pointer;
+  transition: all 0.2s;
+  margin-left: 8px;
+}
+
+.deleteButton:hover {
+  background-color: #E0342A;
+}
+
+.deleteButton:active {
+  background-color: #C62D24;
+}

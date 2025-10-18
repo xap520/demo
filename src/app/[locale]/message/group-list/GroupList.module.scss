@@ -1,0 +1,63 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background: #fff;
+}
+
+.searchWrap {
+  padding: 0 12px 12px 12px;
+  background: #F6F7F8E5;
+}
+
+.list {
+  flex: 1;
+  overflow: auto;
+  position: relative;
+  padding: 0 12px;
+  border-top: 0.5px solid #EBEFF5;
+}
+
+.loading, .empty {
+  padding: 24px;
+  text-align: center;
+  color: #999;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  padding: 12px 0;
+  position: relative;
+  cursor: pointer;
+}
+
+.item:active {
+  background: #f7f8fa;
+}
+
+.avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 4px;
+  object-fit: cover;
+  margin-right: 12px;
+}
+
+.name {
+  font-size: 14px;
+  color: #111;
+}
+
+/* 行内分割线：从头像右缘开始到右侧内边距 12px，和通讯录一致 */
+.item:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  left: calc(36px + 12px); /* 头像36 + 间距12 */
+  right: 0;
+  bottom: 0;
+  height: 1px;
+  background: #F0F0F0;
+}
+
+

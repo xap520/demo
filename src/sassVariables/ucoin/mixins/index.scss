@@ -1,0 +1,6 @@
+// op7
+@mixin site-ucoin() {
+  @if $platform == 'ucoin' {
+    @content;
+  }
+}

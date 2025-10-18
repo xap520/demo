@@ -1,0 +1,481 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background-color: #F6F7F8E5; // 与header背景色一致
+}
+
+.headerRight {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.headerBorder {
+  height: 0.5px;
+  background-color: #EBEFF5;
+}
+
+.testBtn {
+  background: none;
+  border: none;
+  font-size: 16px;
+  color: #ff9500;
+  cursor: pointer;
+  padding: 4px;
+  border-radius: 4px;
+  
+  &:hover {
+    background-color: #f0f0f0;
+  }
+}
+
+.historyBtn {
+  background: none;
+  border: none;
+  font-size: 16px;
+  color: #34c759;
+  cursor: pointer;
+  padding: 4px;
+  border-radius: 4px;
+  
+  &:hover {
+    background-color: #f0f0f0;
+  }
+}
+
+.debugBtn {
+  background: none;
+  border: none;
+  font-size: 16px;
+  color: #007aff;
+  cursor: pointer;
+  padding: 4px;
+  border-radius: 4px;
+  
+  &:hover {
+    background-color: #f0f0f0;
+  }
+}
+
+.moreBtn {
+  width: 20px;
+  height: 20px;
+}
+
+.photoBtn {
+  width: 24px;
+  height: 24px;
+}
+
+.icon24 {
+  width: 24px;
+  height: 24px;
+  display: block;
+}
+
+// 消息容器
+.messagesContainer {
+  flex: 1;
+  overflow-y: auto;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+// 时间戳
+.timeStamp {
+  text-align: center;
+  font-size: 12px;
+  color: #999;
+  margin: 8px 0;
+}
+
+// 消息项
+.messageItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+// 我的消息 - 右对齐
+.fromMe {
+  justify-content: flex-end;
+}
+
+// 对方的消息 - 左对齐
+.fromOther {
+  justify-content: flex-start;
+}
+
+.avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 4px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+// 消息内容
+.messageContent {
+  max-width: 70%;
+  display: flex;
+  flex-direction: column;
+}
+
+.myMessage {
+  align-items: flex-end;
+}
+
+.otherMessage {
+  align-items: flex-start;
+}
+
+// 文本消息
+.textMessage {
+  padding: 8px 12px;
+  border-radius: 4px;
+  font-size: 14px;
+  line-height: 1.4;
+  word-wrap: break-word;
+}
+
+// 我的消息 - 蓝色气泡
+.myMessage .textMessage {
+  background-color: #007aff;
+  color: white;
+}
+
+// 对方的消息 - 灰色气泡
+.otherMessage .textMessage {
+  background-color: #fff;
+  color: #333;
+}
+
+// 图片消息
+.imageMessage {
+  border-radius: 8px;
+  overflow: hidden;
+  max-width: 200px;
+  
+  img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+}
+
+// 视频消息
+.videoMessage {
+  position: relative;
+  border-radius: 8px;
+  overflow: hidden;
+  max-width: 200px;
+  
+  video {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+}
+
+.playIcon {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: rgba(0, 0, 0, 0.6);
+  color: white;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+}
+
+// 更多选项
+.moreOptions {
+  display: flex;
+  gap: 24px;
+  padding: 16px;
+  background-color: #fff;
+  border-top: 1px solid #e0e0e0;
+}
+
+.optionItem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  
+  span {
+    font-size: 12px;
+    color: #666;
+  }
+}
+
+.optionIcon {
+  width: 48px;
+  height: 48px;
+  background-color: #f0f0f0;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+}
+
+.optionIconImg {
+  width: 24px;
+  height: 24px;
+}
+
+// 表情选择器
+.emojiPicker {
+  background-color: #fff;
+  border-top: 1px solid #e0e0e0;
+  padding: 16px;
+}
+
+.emojiGrid {
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.emojiBtn {
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 4px;
+  
+  &:hover {
+    background-color: #f0f0f0;
+  }
+}
+
+.emojiInputBtn {
+  width: 24px;
+  height: 24px;
+}
+
+.emojiPagination {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: #ddd;
+  
+  &:first-child {
+    background-color: #007aff;
+  }
+}
+
+// 输入区域
+.inputArea {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  background-color: #F6F7F8E5;
+  border-top: 0.5px solid #ECECEC66;
+}
+
+.textInput {
+  flex: 1;
+//   border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  padding: 8px 16px;
+  font-size: 14px;
+  outline: none;
+  
+  &:focus {
+    border-color: #007aff;
+  }
+}
+
+// 群聊特有样式
+.pinnedContent {
+  margin-bottom: 16px;
+}
+
+.groupNotification {
+  background-color: #fff;
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 8px;
+  border-left: 4px solid #ff3b30;
+}
+
+.notificationHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.notificationTitle {
+  font-size: 14px;
+  font-weight: 600;
+  color: #ff3b30;
+}
+
+.notificationAction {
+  font-size: 12px;
+  color: #007aff;
+  cursor: pointer;
+  
+  &:hover {
+    text-decoration: underline;
+  }
+}
+
+.notificationContent {
+  font-size: 13px;
+  color: #333;
+  line-height: 1.4;
+}
+
+.pinnedMessage {
+  background-color: #fff;
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 8px;
+  border-left: 4px solid #007aff;
+}
+
+.pinnedHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.pinnedTitle {
+  font-size: 14px;
+  font-weight: 600;
+  color: #007aff;
+}
+
+.pinnedAction {
+  font-size: 12px;
+  color: #007aff;
+  cursor: pointer;
+  
+  &:hover {
+    text-decoration: underline;
+  }
+}
+
+.emptyPinnedContent {
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  padding: 12px;
+  text-align: center;
+}
+
+.emptyText {
+  font-size: 13px;
+  color: #999;
+}
+
+.systemMessages {
+  margin-bottom: 16px;
+}
+
+.systemMessage {
+  text-align: center;
+  padding: 8px 0;
+}
+
+.systemText {
+  font-size: 12px;
+  color: #999;
+//   background-color: #f0f0f0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  display: inline-block;
+}
+
+.systemTextPrimary {
+  font-size: 12px;
+  font-weight: 400;
+  color: #0080FF;
+  display: inline-block;
+}
+
+.systemTextSecondary {
+  font-size: 12px;
+  font-weight: 400;
+  color: #667180;
+  display: inline-block;
+}
+
+.systemTextHighlight {
+  font-size: 12px;
+  font-weight: 400;
+  color: #0080FF;
+  background-color: #f0f0f0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  display: inline-block;
+  cursor: pointer;
+  
+  &:hover {
+    text-decoration: underline;
+  }
+}
+
+.senderName {
+  font-size: 12px;
+  color: #007aff;
+  margin-bottom: 4px;
+  cursor: pointer;
+  font-weight: 500;
+  
+  &:hover {
+    text-decoration: underline;
+  }
+}
+
+// 详情页右箭头
+.rightArrow {
+  width: 16px;
+  height: 16px;
+  margin-left: 8px;
+}
+
+// 详情页开关
+.switch {
+  width: 38px;
+  height: 20px;
+}
+
+
+// 响应式设计
+@media (max-width: 480px) {
+  .messagesContainer {
+    padding: 12px;
+  }
+  
+  .messageContent {
+    max-width: 80%;
+  }
+  
+  .emojiGrid {
+    grid-template-columns: repeat(6, 1fr);
+  }
+}

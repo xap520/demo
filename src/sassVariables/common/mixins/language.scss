@@ -1,0 +1,24 @@
+/* 
+中文
+*/
+@mixin lang-cn() {
+  :global([lang='cn']) & {
+    @content;
+  }
+}
+/* 
+  英文
+  */
+@mixin lang-en() {
+  :global([lang='en']) & {
+    @content;
+  }
+}
+/* 
+  繁体
+  */
+@mixin lang-tcn() {
+  :global([lang='tcn']) & {
+    @content;
+  }
+}

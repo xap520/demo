@@ -1,0 +1,166 @@
+/**
+ * TabBar 样式文件
+ * @description 底部导航栏的样式定义，包含安全距离处理
+ */
+
+@import '@/sassVariables/common/variables.scss';
+
+// TabBar 容器
+.tabBar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  height: 42px;
+  
+  // 安全距离处理（iPhone X系列等设备）+ 10px
+  padding-bottom: calc(env(safe-area-inset-bottom) + 10px);
+  padding-bottom: calc(constant(safe-area-inset-bottom) + 10px); // iOS 11.0-11.2 fallback
+  
+  background: #F6F7F8E5;
+  // border-top: 1px solid #f0f0f0;
+  // box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.1);
+  
+  // 确保在安全区域内
+  @supports (padding: max(0px)) {
+    padding-bottom: max(calc(env(safe-area-inset-bottom) + 10px), 10px);
+  }
+}
+
+.tabContainer {
+  display: flex;
+  height: 42px;
+  align-items: center;
+  justify-content: space-around;
+  padding: 0 8px;
+}
+
+.tabItem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  height: 100%;
+  min-width: 0;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  position: relative;
+  
+  &:active {
+    transform: scale(0.95);
+  }
+
+  &.disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    
+    &:active {
+      transform: none;
+    }
+  }
+}
+
+.iconContainer {
+  position: relative;
+  margin-bottom: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tabIcon {
+  width: 75px;
+  height: 42px;
+  object-fit: contain;
+  transition: all 0.2s ease;
+  
+  // 确保图标清晰度
+  image-rendering: -webkit-optimize-contrast;
+  image-rendering: crisp-edges;
+}
+
+.tabLabel {
+  font-size: 10px;
+  font-weight: 500;
+  line-height: 1;
+  text-align: center;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 100%;
+  color: #666666;
+}
+
+
+.tabItem {
+  @media (hover: hover) {
+    &:hover:not(.disabled) {
+      .tabIcon {
+        transform: scale(1.1);
+      }
+    }
+  }
+}
+
+// 响应式设计
+@media (max-width: 375px) {
+  .tabLabel {
+    font-size: 9px;
+  }
+}
+
+// 大屏设备优化
+@media (min-width: 414px) {
+  .tabLabel {
+    font-size: 11px;
+  }
+
+  // .iconContainer {
+  //   width: 26px;
+  //   height: 26px;
+  // }
+  
+  // .tabIcon {
+  //   width: 26px;
+  //   height: 26px;
+  // }
+}
+
+@media (prefers-color-scheme: dark) {
+  .tabBar {
+    background: #1a1a1a;
+    border-top-color: #333333;
+    box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.3);
+  }
+  
+  .tabLabel {
+    color: #999999;
+  }
+}
+
+@media (prefers-contrast: high) {
+  .tabBar {
+    border-top-width: 2px;
+    border-top-color: #000000;
+  }
+  
+  .tabLabel {
+    color: #000000;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tabItem,
+  .tabIcon,
+  .tabLabel,
+  .activeIndicator {
+    transition: none;
+  }
+  
+  .tabItem:active {
+    transform: none;
+  }
+}

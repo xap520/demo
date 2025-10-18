@@ -1,0 +1,118 @@
+.toastView {
+  position: fixed;
+  top: 50px !important;
+  z-index: 2000;
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  transform: translateZ(1px);
+
+  &.loadingWrap {
+    top: 0 !important;
+  }
+
+  &.needHeight {
+    inset: 0;
+    height: 100%;
+  }
+  @keyframes fade-in {
+    from {
+      background: rgb(0 0 0 / 0%);
+    }
+
+    to {
+      background: rgb(0 0 0 / 68%);
+    }
+  }
+  @keyframes slide-in {
+    from {
+      background: rgb(0 0 0 / 0%);
+      transform: translate3d(0, -100%, 0);
+    }
+
+    to {
+      background: rgb(0 0 0 / 68%);
+      transform: translate3d(0, 0, 0);
+    }
+  }
+
+  .contentView {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    max-width: 330px;
+    margin: 0 auto;
+
+    &.iconView {
+      max-width: 300px;
+      padding: 10px;
+      border-radius: 10px;
+      animation: slide-in ease 0.7s forwards;
+    }
+
+    &.infoView {
+      position: absolute;
+      top: 45%;
+      left: 50%;
+      display: flex;
+      justify-content: center;
+      min-width: 120px;
+      padding: 9px 15px;
+      border-radius: 6px;
+      transform: translate3d(-50%, -50%, 0);
+      animation: fade-in ease 0.3s forwards;
+
+      .toastText {
+        margin-left: 0;
+      }
+    }
+
+    @mixin icon() {
+      display: inline-block;
+      flex-shrink: 0;
+      width: 20px;
+      height: 20px;
+      background-repeat: no-repeat;
+      background-size: 100% 100%;
+    }
+
+    .icon_1 {
+      @include icon();
+
+      background-image: url('~@images/toast/interestSuccess.png');
+    }
+
+    .icon_2 {
+      @include icon();
+
+      background-image: url('~@images/toast/popup-error-icon.png');
+    }
+
+    .icon_3 {
+      @include icon();
+
+      background-image: url('~@images/toast/alert-icon.png');
+    }
+    // more ellipsis
+    @mixin site-more-ellipsis($line: 3) {
+      display: -webkit-box;
+      overflow: hidden;
+      // 硬件加速, 处理部分浏览器兼容显示
+      transform: translate3d(0, 0, 0);
+      -webkit-box-orient: vertical;
+      -webkit-line-clamp: $line;
+    }
+    .toastText {
+      flex: 1;
+      @include site-more-ellipsis(6);
+
+      max-width: 100%;
+      margin-left: 8px;
+      overflow: hidden;
+      font-size: 13px;
+      line-height: normal;
+      color: #fff;
+      word-break: break-all;
+    }
+  }
+}

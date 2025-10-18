@@ -1,0 +1,50 @@
+.main_container {
+  :global {
+    .adm-tabs-tab-list {
+      width: 92vw !important;
+      margin: 0px 4%;
+      background: #eff1f3;
+      border-radius: 10px;
+      margin-bottom: 11px;
+    }
+
+    .adm-tabs-tab-line {
+      background: none;
+    }
+
+    .adm-tabs-tab-active {
+      color: #18a5f1;
+      background: #fff;
+      height: 32px;
+      padding: 0px 12px !important;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 10px;
+    }
+    .adm-tabs-tab {
+      padding: 12px 0px;
+      font-size: 12px;
+    }
+
+    .adm-nav-bar {
+      background: #fff;
+    }
+
+    .adm-tabs-header {
+      background: #fff;
+      border-bottom: 1px solid #fff;
+    }
+
+    .adm-tabs-content {
+      padding: 0px !important;
+    }
+
+    .adm-tabs{
+      height: 100%;
+    }
+    .adm-tabs-content{
+      height: 100%;
+    }
+  }
+}

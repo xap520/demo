@@ -1,0 +1,6 @@
+// op8
+@mixin site-op8() {
+  @if $platform == 'op8' {
+    @content;
+  }
+}

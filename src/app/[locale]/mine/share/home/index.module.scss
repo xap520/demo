@@ -1,0 +1,42 @@
+.home_container {
+  .bg_style {
+    background: linear-gradient(90deg, #18a5f1 0%, #61c8ff 100%);
+  }
+
+  :deep(.van-count-down) {
+    font-size: 10px;
+    color: #7c8894;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    align-items: end;
+    height: 15px;
+    line-height: 15px;
+  }
+
+  .get_btn {
+    background: linear-gradient(90deg, #18a5f1 0%, #61c8ff 100%);
+  }
+
+  .scroll_container {
+    overflow: auto;
+    overflow-x: scroll;
+    scrollbar-width: none;
+    /* Firefox */
+    -ms-overflow-style: none;
+    /* IE/Edge */
+  }
+
+  /* Chrome/Safari/Opera */
+  .scroll_container::-webkit-scrollbar {
+    display: none;
+  }
+
+  .link_box {
+    word-break: break-all;
+    /* 允许长单词或URL换行 */
+    word-wrap: break-word;
+    /* 或者使用更现代的属性 */
+    overflow-wrap: break-word;
+  }
+}

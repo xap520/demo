@@ -1,0 +1,141 @@
+[data-theme='light'] {
+  &:root {
+    // static
+    --static-light: #fff;
+    --static-light-50: rgb(255 255 255 / 60%);
+    --static-dark: #22272a;
+    --static-dark-50: rgb(34 39 42 / 60%);
+    // cta
+    --cta-main: #4ab55c;
+    --cta-hover: #6ec47c;
+    --cta-dark: #42a352;
+    --cta-600: #49b356;
+    --cta-500: #a4daad;
+    --cta-300: #dbf0de;
+    --cta-100: #f4fbf5;
+    --cta-main-50: rgb(74 181 92 / 50%);
+    --cta-main-30: rgb(74 181 92 / 30%);
+    --cta-main-10: rgb(74 181 92 / 10%);
+    --cta-main-5: rgb(74 181 92 / 5%);
+    // success
+    --success-main: #5ccd62;
+    --success-hover: #82d987;
+    --success-dark: #3abb40;
+    --success-600: #49b356;
+    --success-500: #a9e5ac;
+    --success-300: #d0f1d2;
+    --success-30: #f3fbf4;
+    --success-main-50: rgb(92 205 98 / 50%);
+    --success-main-30: rgb(92 205 98 / 30%);
+    --success-main-10: rgb(92 205 98 / 10%);
+    --success-main-3: rgb(92 205 98 / 3%);
+    //info
+    --info-main: #287fed;
+    --info-hover: #569af1;
+    --info-dark: #1163cf;
+    --info-500: #85b6f5;
+    --info-300: #b4d2f9;
+    --info-30: #f1f7fe;
+    --info-main-50: rgb(40 127 237 / 50%);
+    --info-main-30: rgb(40 127 237 / 30%);
+    --info-main-10: rgb(40 127 237 / 10%);
+    --info-main-3: rgb(40 127 237 / 3%);
+    // warning
+    --warning-main: #ecbb34;
+    --warning-hover: #f0ca60;
+    --warning-dark: #eab21a;
+    --warning-600: #f8c100;
+    --warning-500: #f5da8f;
+    --warning-300: #f9e9be;
+    --warning-30: #fcf3da;
+    --warning-main-50: rgb(236 187 52 / 50%);
+    --warning-main-30: rgb(236 187 52 / 30%);
+    --warning-main-10: rgb(236 187 52 / 10%);
+    --warning-main-3: rgb(236 187 52 / 3%);
+    // danger
+    --danger-main: #e6515e;
+    --danger-hover: #ec7e87;
+    --danger-dark: #e02435;
+    --danger-500: #f3aab0;
+    --danger-300: #f9d7da;
+    --danger-100: #fdf2f3;
+    --danger-main-50: rgb(230 81 94 / 50%);
+    --danger-main-30: rgb(230 81 94 / 30%);
+    --danger-main-10: rgb(230 81 94 / 10%);
+    --danger-main-3: rgb(230 81 94 / 3%);
+    // 字体
+    ---white: #fff;
+    --element-text-main: #000;
+    --element-text-900: #63717b;
+    --element-text-800: #8d9da8;
+    --element-text-600: #8f9aa3;
+    --element-text-300: #d5d9dd;
+    --element-text-main-90: rgb(0 0 0 / 90%);
+    --element-text-main-80: rgb(0 0 0 / 80%);
+    --element-text-main-60: rgb(0 0 0 / 60%);
+    --element-text-main-30: rgb(0 0 0 / 30%);
+    --element-text-main-10: rgb(0 0 0 / 10%);
+    --element-text-main-4: rgb(0 0 0 / 4%);
+    // 背景
+    --background-main: #f4f5f6;
+    --background-900: #fff;
+    --background-800: #f4f5f6;
+    --background-600: #eaebeb;
+    --background-300: #e5e7e8;
+    --background-main-60: rgb(255 255 255 / 60%);
+    --background-main-30: rgb(255 255 255 / 30%);
+    --background-main-10: rgb(255 255 255 / 10%);
+    --background-main-5: rgb(255 255 255 / 5%);
+    --background-main-4: rgb(255 255 255 / 4%);
+    // Secondary
+    --secondary-main: #375df7;
+    --secondary-hover: #6784f9;
+    --secondary-dark: #0a37f0;
+    --secondary-500: #98acfb;
+    --secondary-300: #c9d3fd;
+    --secondary-30: #f0f3fe;
+    --secondary-main-50: rgb(55 93 247 / 50%);
+    --secondary-main-30: rgb(55 93 247 / 30%);
+    --secondary-main-10: rgb(55 93 247 / 10%);
+    --secondary-main-3: rgb(55 93 247 / 6%);
+  }
+}
+
+[data-theme='dark'] {
+  &:root {
+    ---white: #fff;
+    --element-text-main: #fff;
+    --element-text-900: #8d9da8;
+    --element-text-800: #8d9da8;
+    --element-text-600: #e3e6e8;
+    --element-text-300: #d5d9dd;
+    --element-text-main-90: rgb(255 255 255 / 90%);
+    --element-text-main-80: rgb(255 255 255 / 80%);
+    --element-text-main-60: rgb(255 255 255 / 60%);
+    --element-text-main-30: rgb(255 255 255 / 30%);
+    --element-text-main-10: rgb(255 255 255 / 10%);
+    --element-text-main-4: rgb(255 255 255 / 4%);
+    // 背景
+    --background-main: #1a212a;
+    --background-900: #2c323a;
+    --background-800: #4c515a;
+    --background-600: #8d9da8;
+    --background-300: #d6dde6;
+    --background-main-60: rgb(26 33 42 / 60%);
+    --background-main-30: rgb(26 33 42 / 30%);
+    --background-main-10: rgb(26 33 42 / 10%);
+    --background-main-5: rgb(26 33 42 / 5%);
+    --background-main-4: rgb(26 33 42 / 4%);
+    // Secondary
+    --secondary-main: #5c7cff;
+    --secondary-hover: #94a9ff;
+    --secondary-dark: #2e57ff;
+    --secondary-500: #c7d2ff;
+    --secondary-300: #e0e7ff;
+    --secondary-30: #eff2ff;
+    --secondary-main-50: rgb(92 124 255 / 50%);
+    --secondary-main-30: rgb(92 124 255 / 30%);
+    --secondary-main-10: rgb(92 124 255 / 10%);
+    --secondary-main-3: rgb(92 124 255 / 6%);
+  }
+}

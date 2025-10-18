@@ -1,0 +1,3 @@
+# 文件夹说明
+该文件夹为各个站点及公共 sass变量、mixins、function
+主题变量根据脚本生成存放到themeVariablesFromUI文件夹下

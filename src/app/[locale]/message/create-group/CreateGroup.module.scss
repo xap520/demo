@@ -1,0 +1,177 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background: #f6f7f8e5;
+}
+
+.searchBarWrap {
+  padding: 8px 12px;
+  background: #f6f7f8e5;
+}
+
+.content {
+  position: relative;
+  flex: 1;
+  overflow: auto;
+  background: #fff;
+}
+
+.loading {
+  padding: 24px;
+  text-align: center;
+  color: #999;
+}
+
+.empty {
+  padding: 48px 0;
+  text-align: center;
+  color: #98a4b2;
+}
+
+.emptyText {
+  margin-bottom: 60px;
+  font-size: 14px;
+  color: #000000;
+  font-weight: 400;
+}
+
+.keyword {
+  font-size: 16px;
+  color: #667180;
+  font-weight: 400;
+}
+
+.emptyImg {
+  width: 180px;
+  height: 180px;
+  display: inline-block;
+}
+
+.list {
+  padding-bottom: 80px; // 给底部按钮预留空间
+}
+
+.sectionHeader {
+  padding: 8px 12px;
+  color: #98a4b2;
+  font-size: 12px;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  cursor: pointer;
+  border-bottom: 0.5px solid #f2f2f2;
+}
+
+.itemLeft {
+  width: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.checkbox {
+  width: 16px;
+  height: 16px;
+}
+
+.checkboxIcon {
+  width: 16px;
+  height: 16px;
+  display: block;
+}
+
+.avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 4px;
+  object-fit: cover;
+}
+
+.name {
+  font-size: 14px;
+  color: #333;
+}
+
+.indexBar {
+  position: absolute;
+  right: 6px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  user-select: none;
+}
+
+.indexItem {
+  padding: 0;
+  font-size: 10px;
+  color: #98a4b2;
+  line-height: 12px;
+}
+
+.active {
+  color: #007aff;
+  font-size: 12px;
+}
+
+.footer {
+  position: sticky;
+  bottom: 0;
+  background: #fff;
+  border-top: 0.5px solid #ececec66;
+  padding: 8px 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.selectAll {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: transparent;
+  border: none;
+  padding: 0;
+}
+
+.selectAllIcon {
+  width: 12px;
+  height: 12px;
+  display: block;
+}
+
+.selectAllText {
+  font-size: 12px;
+  color: #98A4B2;
+}
+
+.submitBtn {
+//   min-width: 88px;
+  padding: 0 12px;
+  height: 28px;
+  border: none;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 12px;
+}
+
+.enabled {
+  background: #0080FF;
+  color: #fff;
+}
+
+.disabled {
+  background: #EDEFF2;
+  color: #98A4B2;
+
+}
+
+

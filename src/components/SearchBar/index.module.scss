@@ -1,0 +1,50 @@
+.container {
+  width: 100%;
+}
+
+.box {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #fff;
+  border-radius: 6px;
+  padding: 8px 16px;
+  height: 32px;
+  box-sizing: border-box;
+}
+
+.iconWrap {
+  margin-right: 4px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.iconImg {
+  width: 14px;
+  height: 14px;
+}
+
+.input {
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 14px;
+  color: #333;
+  text-align: left;
+  width: 30px;
+  transition: width 0.3s ease;
+}
+
+.input:focus {
+  width: 300px;
+}
+
+.input::placeholder {
+  color: #98A4B2;
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 400;
+}

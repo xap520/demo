@@ -1,0 +1,99 @@
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0,0,0,0.01);
+  z-index: 999;
+}
+
+.menu {
+  position: fixed;
+  background-color: #333;
+  border-radius: 4px;
+  padding: 0;
+  width: 108px;
+  z-index: 1000;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.arrow {
+  position: absolute;
+  top: -5px; /* 直接用整数定位，避免 transform 带来的子像素误差 */
+  right: 12px;
+  width: 10px;
+  height: 5px;
+  background: #333; /* 与菜单背景一致 */
+  clip-path: polygon(50% 0, 0 100%, 100% 100%);
+  z-index: 2;
+}
+
+/* 盖缝：避免极端 DPR 下的细线，可保留为 1px */
+.menu::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 12px;
+  transform: translateX(-5px);
+  width: 12px; /* 稍加宽，覆盖圆角相邻区域 */
+  height: 2px; /* 更稳妥的遮盖高度 */
+  background: #333;
+}
+
+.menuItem {
+  display: flex;
+  align-items: center;
+  height: 46px;
+  padding: 0 12px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  position: relative;
+  
+  &:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+  }
+  
+  &:active {
+    background-color: rgba(255, 255, 255, 0.2);
+  }
+  
+  &:not(:last-child)::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 72px;
+    height: 0.5px;
+    background-color: #6B7B9933;
+  }
+}
+
+.menuIcon {
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 8px;
+  color: #fff;
+}
+
+.menuIconImg {
+  width: 20px;
+  height: 20px;
+  display: block;
+}
+
+.menuContent {
+  flex: 1;
+  display: flex;
+  align-items: center;
+}
+
+.menuTitle {
+  color: #fff;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+}

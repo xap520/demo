@@ -1,0 +1,68 @@
+/* .checkboxContainer {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+
+  .checkbox {
+    flex-shrink: 0;
+    width: 20px;
+    height: 20px;
+    background: url('./images/unchecked.svg') no-repeat;
+    background-size: 100% 100%;
+    // transition: background 0.3s;
+    @include theme-dark() {
+      background-image: url('./images/unchecked_dark.svg');
+    }
+
+    &.checked {
+      background-image: url('./images/checked.svg');
+    }
+  }
+}
+
+ */
+
+.op-checkbox-icon {
+  width: 100%;
+  height: 100%;
+  background: url('./images/unchecked.svg');
+  background-size: 100% 100%;
+}
+.op-checkbox-circle-icon {
+  width: 100%;
+  height: 100%;
+  background: url('./images/radio.svg');
+  background-size: 100% 100%;
+}
+
+.op-checkbox-icon-checked {
+  width: 100%;
+  height: 100%;
+  background-image: url('./images/checked_dark.svg');
+  background-size: 100% 100%;
+}
+.op-checkbox-circle-icon-checked {
+  width: 100%;
+  height: 100%;
+  background-image: url('./images/radio_checked.svg');
+  background-size: 100% 100%;
+}
+
+[data-theme='dark'] {
+  .op-checkbox-icon {
+    background: url('./images/unchecked_dark.svg');
+    background-size: 100% 100%;
+  }
+  .op-checkbox-circle-icon {
+    width: 100%;
+    height: 100%;
+    background: url('./images/radio_dark.svg');
+    background-size: 100% 100%;
+  }
+  .op-checkbox-icon-checked {
+    width: 100%;
+    height: 100%;
+    background-image: url('./images/checked_dark.svg');
+    background-size: 100% 100%;
+  }
+}
